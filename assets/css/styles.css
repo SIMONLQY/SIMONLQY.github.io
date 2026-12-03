@@ -611,6 +611,12 @@ section > p:last-child {
   font-weight: 500;
 }
 
+.venue-neurips {
+  background: #faf5ff;
+  color: #6b21a8;
+  border-color: #e9d5ff;
+}
+
 .venue-icml {
   background: #fff7ed;
   color: #9a3412;
