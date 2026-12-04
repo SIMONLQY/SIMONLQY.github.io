@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Coding agent forecasting official tests and rendered product state rather than tool observation — PreVision">
+  <defs>
+    <linearGradient id="bgPV" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#c7d2fe"/>
+    </linearGradient>
+    <marker id="arrIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3730a3"/>
+    </marker>
+    <marker id="arrMuted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect width="320" height="200" fill="url(#bgPV)"/>
+  <circle cx="38" cy="166" r="44" fill="#dbeafe" fill-opacity="0.75"/>
+  <circle cx="290" cy="34" r="38" fill="#818cf8" fill-opacity="0.22"/>
+
+  <!-- Left: agent edit action -->
+  <rect x="20" y="42" width="66" height="52" rx="6" fill="#fff" stroke="#4f46e5" stroke-width="1.6"/>
+  <text x="53" y="57" text-anchor="middle" font-family="-apple-system,'Helvetica Neue',sans-serif" font-size="8.5" font-weight="700" fill="#312e81">agent edit</text>
+  <g stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round">
+    <line x1="30" y1="67" x2="62" y2="67"/>
+    <line x1="30" y1="75" x2="74" y2="75" stroke="#4f46e5"/>
+    <line x1="30" y1="83" x2="54" y2="83"/>
+  </g>
+
+  <!-- Dimmed / crossed-out observation path -->
+  <path d="M 88 52 L 116 40" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 2" marker-end="url(#arrMuted)"/>
+  <rect x="120" y="24" width="58" height="24" rx="4" fill="#fff" fill-opacity="0.65" stroke="#94a3b8" stroke-width="1.1"/>
+  <text x="149" y="39" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="#64748b">obs: "OK"</text>
+  <line x1="125" y1="28" x2="173" y2="44" stroke="#ef4444" stroke-width="1.4" stroke-opacity="0.75"/>
+
+  <!-- Highlighted product forecast arcs -->
+  <path d="M 88 68 Q 136 62 184 50" stroke="#3730a3" stroke-width="1.7" fill="none" marker-end="url(#arrIndigo)"/>
+  <path d="M 88 78 Q 136 96 184 96" stroke="#3730a3" stroke-width="1.7" fill="none" marker-end="url(#arrIndigo)"/>
+  <text x="144" y="79" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="9" fill="#312e81">forecast</text>
+
+  <!-- Right top: official tests product state -->
+  <rect x="190" y="28" width="108" height="36" rx="5" fill="#fff" stroke="#059669" stroke-width="1.6"/>
+  <text x="200" y="42" font-family="-apple-system,'Helvetica Neue',sans-serif" font-size="8.5" font-weight="700" fill="#065f46">official tests</text>
+  <rect x="200" y="48" width="10" height="8" rx="1.5" fill="#10b981"/>
+  <rect x="213" y="48" width="10" height="8" rx="1.5" fill="#10b981"/>
+  <rect x="226" y="48" width="10" height="8" rx="1.5" fill="#10b981"/>
+  <text x="266" y="55" text-anchor="middle" font-family="-apple-system,'Helvetica Neue',sans-serif" font-size="8.5" font-weight="700" fill="#059669">✓ PASS</text>
+
+  <!-- Right bottom: rendered program product state -->
+  <rect x="190" y="72" width="108" height="42" rx="5" fill="#fff" stroke="#4f46e5" stroke-width="1.6"/>
+  <line x1="190" y1="83" x2="298" y2="83" stroke="#e0e7ff" stroke-width="1.2"/>
+  <circle cx="197" cy="77.5" r="1.8" fill="#cbd5e1"/>
+  <circle cx="203" cy="77.5" r="1.8" fill="#cbd5e1"/>
+  <text x="249" y="80" text-anchor="middle" font-family="-apple-system,'Helvetica Neue',sans-serif" font-size="7.5" font-weight="600" fill="#3730a3">rendered product</text>
+  <rect x="199" y="88" width="38" height="19" rx="2.5" fill="#dbeafe" stroke="#60a5fa" stroke-width="1"/>
+  <rect x="243" y="88" width="26" height="8" rx="2" fill="#e0e7ff"/>
+  <rect x="243" y="99" width="26" height="8" rx="2" fill="#c7d2fe"/>
+  <text x="284" y="102" text-anchor="middle" font-family="-apple-system,'Helvetica Neue',sans-serif" font-size="11" font-weight="700" fill="#059669">✓</text>
+
+  <line x1="130" y1="130" x2="190" y2="130" stroke="#4f46e5" stroke-width="1" stroke-opacity="0.35"/>
+  <text x="160" y="155" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="16" font-weight="700" fill="#1e1b4b">PreVision</text>
+  <text x="160" y="178" text-anchor="middle" font-family="-apple-system,'Helvetica Neue',sans-serif" font-size="10" fill="#3730a3" letter-spacing="0.25">Product-Level World Models for Coding Agents</text>
+</svg>
